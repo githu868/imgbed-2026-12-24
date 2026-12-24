@@ -1,0 +1,13 @@
+# 个人图床，不希望被搜索引擎收录
+User-agent: *
+Disallow: /
+
+# 明确禁止常见爬虫
+User-agent: Googlebot
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: bingbot
+Disallow: /
